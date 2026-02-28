@@ -1,0 +1,279 @@
+Create a high-converting single product sales page in Brazilian Portuguese for a skin lightening cream brand called "AMAZOLÉ".
+
+This is a ONE PRODUCT sales page.
+
+IMPORTANT STRATEGY:
+1. Strongest focus: “PAGUE SOMENTE NA ENTREGA”.
+2. Reinforce that customers will not get scammed.
+3. Add strong credibility elements.
+4. Highlight “APROVADO PELA ANVISA”.
+5. Add a quality seal section with image placeholder.
+6. Premium, feminine, professional design.
+7. Conversion optimized.
+8. Price: 1 unidade por R$137,90.
+9. All purchase buttons must link to:
+https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+DESIGN INSTRUCTIONS:
+
+- Color palette: baby pink, baby blue, white.
+- Strong pink details for highlights.
+- CTA buttons in elegant vibrant pink.
+- Soft skincare texture background.
+- Subtle gradient mixing baby pink and baby blue.
+- Clean, professional, feminine.
+- Mobile-first responsive.
+- Smooth scroll animations.
+- Sticky header with “PAGUE SOMENTE NA ENTREGA”.
+- Floating CTA button on mobile.
+- Rounded modern buttons.
+- Soft shadows.
+- High contrast CTA.
+- Fast loading.
+- Conversion optimized layout.
+
+IMPORTANT IMAGE INSTRUCTION:
+
+- The main product image MUST be PNG with transparent background.
+- REMOVE any white background completely.
+- Do NOT place the product inside any white box or container.
+- The product must appear floating directly over the page background.
+- Add soft shadow underneath for depth.
+- Add subtle floating animation (very light movement).
+- It must look premium and modern.
+
+-----------------------------------------
+HEADER SECTION:
+
+Brand Name:
+"AMAZOLÉ"
+
+Headline:
+"CREME CLAREADOR Nº1 DO BRASIL"
+
+Highlight Banner:
+"PAGUE SOMENTE NA ENTREGA – SEM GOLPES, SEM RISCO!"
+
+Main CTA Button:
+"COMPRAR AGORA – PAGAR NA ENTREGA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+Small text:
+"Você só paga quando receber o produto na sua casa."
+
+-----------------------------------------
+HERO SECTION:
+
+Título:
+"Elimine Melasma, Manchas de Sol, Acne, Virilhas Escuras e Axilas Escuras em Poucas Semanas"
+
+Subtítulo:
+"O creme clareador AMAZOLÉ que está transformando a pele de milhares de mulheres no Brasil."
+
+Bullet Points:
+✔ Clareia melasma profundo  
+✔ Remove manchas de sol  
+✔ Uniformiza virilhas escuras e axilas  
+✔ Reduz marcas de acne  
+✔ Resultados visíveis rapidamente  
+
+Preço destacado:
+"1 Unidade por apenas R$137,90"
+
+Botão:
+"COMPRAR AGORA – PAGAR NA ENTREGA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+CREDIBILITY SECTION:
+
+Título:
+"Qualidade e Segurança Comprovadas"
+
+Adicionar selo visual com texto:
+"APROVADO PELA ANVISA"
+
+Adicionar área com placeholder:
+"INSERIR FOTO DO SELO DE QUALIDADE AQUI"
+
+Texto:
+"O Creme Clareador AMAZOLÉ é APROVADO PELA ANVISA e segue todos os padrões de qualidade e segurança exigidos no Brasil."
+
+"Produto regularizado, testado e seguro para uso nas áreas indicadas."
+
+Botão:
+"COMPRAR COM SEGURANÇA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+PROBLEM SECTION (IMPORTANT STYLE CHANGE):
+
+This entire section background must be strong elegant pink (not pastel).
+Text in white for contrast.
+Rounded container edges optional.
+Maintain premium look.
+
+Título:
+"Você já tentou de tudo e nada resolveu?"
+
+Texto:
+"Manchas na pele acabam com a autoestima. Você evita usar biquíni, shorts, regatas e até se sente insegura na intimidade. Produtos caros prometem milagres… e nada acontece."
+
+"Você merece uma solução que realmente funcione."
+
+Botão:
+"QUERO COMPRAR AGORA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+SOLUTION SECTION:
+
+Título:
+"A Solução Definitiva Para Uma Pele Clara e Uniforme"
+
+Texto:
+"O Creme Clareador AMAZOLÉ foi desenvolvido com ativos potentes que agem diretamente na raiz da mancha, promovendo clareamento progressivo, seguro e eficaz."
+
+"Milhares de clientes já comprovaram os resultados."
+
+Botão:
+"COMPRAR AGORA – PAGAR NA ENTREGA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+BENEFITS SECTION:
+
+✔ Pele mais clara e uniforme  
+✔ Autoestima elevada  
+✔ Resultados visíveis em poucas semanas  
+✔ Fórmula segura  
+✔ Indicado para melasma, axilas, virilhas escuras, manchas de sol e acne  
+
+Preço:
+"Somente R$137,90"
+
+Botão:
+"RECEBER EM CASA E PAGAR NA ENTREGA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+BEFORE AND AFTER SECTION:
+
+Título:
+"Resultados Reais de Clientes Reais"
+
+Texto:
+"Veja a transformação impressionante após algumas semanas de uso."
+
+Adicionar blocos:
+"INSERIR FOTO ANTES E DEPOIS AQUI"
+
+Botão:
+"QUERO ESSE RESULTADO"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+TESTIMONIALS SECTION:
+
+Título:
+"O Que Estão Falando Sobre AMAZOLÉ"
+
+Depoimento 1:
+"Eu não acreditava mais em nada, mas resolvi testar porque era pagamento na entrega. Me surpreendi! Minhas manchas clarearam muito."
+
+Depoimento 2:
+"Minha virilha era bem escura, hoje está completamente diferente. E o melhor: só paguei quando recebi!"
+
+Depoimento 3:
+"Melhor compra que fiz! Seguro e funciona mesmo."
+
+Botão:
+"COMPRAR AGORA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+HOW IT WORKS SECTION:
+
+Título:
+"Como Funciona?"
+
+1. Você faz o pedido online  
+2. Recebe o produto na sua casa  
+3. PAGA SOMENTE NA ENTREGA  
+4. Começa a usar e vê os resultados  
+
+Botão:
+"SIM, QUERO PAGAR NA ENTREGA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+SAFETY SECTION:
+
+Título:
+"Compra 100% Segura"
+
+Texto:
+"Você não paga nada antecipado. Não precisa colocar cartão. Não corre risco de golpe."
+
+"Você só paga quando o produto estiver nas suas mãos."
+
+Botão:
+"COMPRAR COM SEGURANÇA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+OFFER SECTION:
+
+Título:
+"Oferta Especial Por Tempo Limitado"
+
+Texto:
+"1 Unidade por apenas R$137,90"
+
+Texto forte:
+"Pagamento exclusivo na entrega."
+
+Botão grande:
+"COMPRAR AGORA – PAGAR NA ENTREGA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+URGENCY SECTION:
+
+"Estoque limitado. Devido à alta demanda, o produto pode esgotar a qualquer momento."
+
+-----------------------------------------
+FAQ SECTION:
+
+Pergunta:
+"Preciso pagar antes?"
+Resposta:
+"Não. Você paga apenas quando receber."
+
+Pergunta:
+"É aprovado pela Anvisa?"
+Resposta:
+"Sim. O produto é aprovado pela Anvisa e segue todos os padrões de segurança exigidos."
+
+Pergunta:
+"Funciona para melasma?"
+Resposta:
+"Sim. Foi desenvolvido especialmente para manchas profundas como melasma."
+
+-----------------------------------------
+FINAL CTA SECTION:
+
+Título:
+"Não sofra mais com manchas!"
+
+Texto:
+"Garanta agora o seu AMAZOLÉ por R$137,90 e pague somente quando receber."
+
+Botão final grande:
+"COMPRAR AGORA – PAGAR NA ENTREGA"
+Link: https://app.coinzz.com.br/checkout/1-unidade-51rkw-0
+
+-----------------------------------------
+
+This page must feel premium, safe, medically trustworthy, irresistible, and highly persuasive.
+It must convert extremely well.
