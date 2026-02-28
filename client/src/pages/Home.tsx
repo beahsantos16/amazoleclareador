@@ -64,10 +64,10 @@ function Hero() {
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center relative z-10">
         <FadeIn>
-          <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-display font-bold text-foreground leading-[1.1] mb-6">
+          <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-display font-medium text-foreground leading-[1.2] mb-6">
             Creme Esfoliante Clareador que Elimina Manchas Escuras nas Axilas, Virilha, Melasma e Marcas de Acne
           </h1>
-          <p className="text-lg md:text-xl text-foreground/80 mb-8 leading-relaxed font-medium">
+          <p className="text-lg md:text-xl text-foreground/80 mb-8 leading-[1.6] font-normal">
             O Creme Esfoliante Clareador AMAZOLÉ que clareia todos os tipos de manchas e transforma sua pele em poucas semanas.
           </p>
           <ul className="space-y-4 mb-10">
@@ -116,13 +116,13 @@ function Credibility() {
             <img src={sealImage} alt="Selo de Aprovação" className="w-24 h-24 md:w-32 md:h-32 object-contain" />
           </div>
           <div className="text-center md:text-left max-w-xl">
-            <h2 className="text-2xl md:text-3xl font-display font-bold mb-4 text-foreground">
+            <h2 className="text-2xl md:text-3xl font-display font-medium mb-4 text-foreground">
               Qualidade e Segurança Comprovadas
             </h2>
-            <div className="inline-block bg-green-100 text-green-800 font-bold px-4 py-1.5 rounded-full text-xs md:text-sm tracking-wide mb-5">
+            <div className="inline-block bg-green-100 text-green-800 font-medium px-4 py-1.5 rounded-full text-xs md:text-sm tracking-wide mb-5">
               APROVADO PELA ANVISA
             </div>
-            <p className="text-foreground/70 leading-relaxed md:text-lg">
+            <p className="text-foreground/70 leading-[1.6] md:text-lg font-normal">
               O Creme Clareador AMAZOLÉ é APROVADO PELA ANVISA e segue todos os padrões de qualidade e segurança exigidos no Brasil. Produto regularizado, testado e seguro para uso nas áreas indicadas.
             </p>
           </div>
@@ -140,11 +140,11 @@ function Problem() {
       
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
         <FadeIn>
-          <h2 className="text-3xl md:text-5xl lg:text-6xl font-display font-bold mb-8 leading-tight drop-shadow-md">
+          <h2 className="text-3xl md:text-5xl lg:text-6xl font-display font-medium mb-8 leading-tight drop-shadow-md">
             Você já tentou de tudo e nada resolveu?
           </h2>
-          <p className="text-lg md:text-2xl text-white/90 leading-relaxed mb-12 max-w-3xl mx-auto font-light">
-            Manchas na pele acabam com a autoestima. Você evita usar biquíni, shorts, regatas e até se sente insegura na intimidade. Produtos caros prometem milagres... e nada acontece. Você merece uma solução que <span className="font-bold underline decoration-white/40 underline-offset-8">realmente funcione</span>.
+          <p className="text-lg md:text-2xl text-white/90 leading-[1.6] mb-12 max-w-3xl mx-auto font-normal">
+            Manchas na pele acabam com a autoestima. Você evita usar biquíni, shorts, regatas e até se sente insegura na intimidade. Produtos caros prometem milagres... e nada acontece. Você merece uma solução que <span className="font-medium underline decoration-white/40 underline-offset-8">realmente funcione</span>.
           </p>
           <CtaButton variant="white" className="mt-8 mx-auto" />
         </FadeIn>
@@ -167,16 +167,16 @@ function Solution() {
         </FadeIn>
         
         <FadeIn delay={0.2} className="order-1 md:order-2">
-          <h2 className="text-3xl md:text-5xl font-display font-bold mb-6 text-foreground leading-[1.15]">
+          <h2 className="text-3xl md:text-5xl font-display font-medium mb-6 text-foreground leading-[1.2]">
             A Solução Definitiva Para Uma <span className="text-[#e63982] italic">Pele Clara e Uniforme</span>
           </h2>
-          <p className="text-lg md:text-xl text-foreground/75 leading-relaxed mb-6 font-medium">
+          <p className="text-lg md:text-xl text-foreground/75 leading-[1.6] mb-6 font-normal">
             O Creme Esfoliante Clareador AMAZOLÉ combina ação esfoliante suave com ativos clareadores potentes que ajudam a remover células mortas e agir diretamente nas manchas.
           </p>
-          <p className="text-lg md:text-xl text-foreground/75 leading-relaxed mb-6 font-medium">
+          <p className="text-lg md:text-xl text-foreground/75 leading-[1.6] mb-6 font-normal">
             Ele pode ser utilizado nas axilas, virilhas escuras, manchas de melasma, manchas solares e marcas de acne.
           </p>
-          <p className="text-lg md:text-xl text-foreground/75 leading-relaxed mb-10 font-medium font-bold text-[#e63982]">
+          <p className="text-lg md:text-xl text-foreground/75 leading-[1.6] mb-10 font-medium text-[#e63982]">
             Um único produto, múltiplos benefícios para sua pele.
           </p>
           <CtaButton className="items-start" />
@@ -202,7 +202,7 @@ function Benefits() {
           <div className="absolute top-0 right-0 w-32 h-32 bg-pink-100 rounded-bl-[100px] -z-0"></div>
           
           <FadeIn className="relative z-10">
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold mb-10 text-foreground">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-medium mb-10 text-foreground">
               Tudo o que você ganha ao usar <span className="text-[#e63982]">AMAZOLÉ</span>
             </h2>
             <ul className="space-y-4 mb-12 text-left max-w-2xl mx-auto">
@@ -211,7 +211,7 @@ function Benefits() {
                   <div className="bg-[#e63982] rounded-full p-1.5 shrink-0 shadow-inner">
                     <CheckCircle2 className="w-5 h-5 md:w-6 md:h-6 text-white" />
                   </div>
-                  <span className="font-bold text-foreground/90 text-[15px] md:text-lg">{b}</span>
+                  <span className="font-medium text-foreground/90 text-[15px] md:text-lg leading-[1.5]">{b}</span>
                 </li>
               ))}
             </ul>
@@ -234,10 +234,10 @@ function BeforeAndAfter() {
     <section className="py-20 md:py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FadeIn className="text-center mb-16">
-          <h2 className="text-3xl md:text-5xl font-display font-bold text-foreground mb-6">
+          <h2 className="text-3xl md:text-5xl font-display font-medium text-foreground mb-6">
             Resultados Reais de <span className="text-[#e63982] italic">Clientes Reais</span>
           </h2>
-          <p className="text-lg md:text-xl text-foreground/70 max-w-2xl mx-auto font-medium">
+          <p className="text-lg md:text-xl text-foreground/70 max-w-2xl mx-auto font-normal leading-[1.6]">
             Veja a transformação impressionante após algumas semanas de uso.
           </p>
         </FadeIn>
@@ -324,10 +324,10 @@ function HowItWorks() {
     <section className="py-20 md:py-32 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <FadeIn className="text-center mb-16 md:mb-24">
-          <h2 className="text-3xl md:text-5xl font-display font-bold text-foreground mb-6">
+          <h2 className="text-3xl md:text-5xl font-display font-medium mb-6 text-foreground">
             Como Funciona?
           </h2>
-          <p className="text-lg md:text-xl text-foreground/70 max-w-2xl mx-auto font-medium">
+          <p className="text-lg md:text-xl text-foreground/70 max-w-2xl mx-auto font-normal leading-[1.6]">
             Comprar o AMAZOLÉ é fácil, seguro e sem dor de cabeça.
           </p>
         </FadeIn>
@@ -341,10 +341,10 @@ function HowItWorks() {
                 <s.icon className="w-10 h-10 text-[#e63982]" />
               </div>
               <div className="text-center px-4">
-                <h3 className="font-display font-bold text-xl md:text-2xl mb-4 text-foreground">
+                <h3 className="font-display font-medium text-xl md:text-2xl mb-4 text-foreground">
                   <span className="text-[#e63982] mr-2">{i + 1}.</span>{s.title}
                 </h3>
-                <p className="text-foreground/70 text-[15px] leading-relaxed font-medium">{s.desc}</p>
+                <p className="text-foreground/70 text-[15px] leading-[1.6] font-normal">{s.desc}</p>
               </div>
             </FadeIn>
           ))}
@@ -365,14 +365,14 @@ function SafetyAndOffer() {
         <div className="grid md:grid-cols-2 gap-12 items-center bg-white p-8 md:p-16 rounded-[3rem] shadow-2xl shadow-pink-100 border border-pink-100 relative overflow-hidden">
           
           <FadeIn className="relative z-10">
-            <div className="inline-flex items-center gap-2 bg-green-100 text-green-800 px-5 py-2.5 rounded-full font-bold text-sm tracking-wide mb-8">
+            <div className="inline-flex items-center gap-2 bg-green-100 text-green-800 px-5 py-2.5 rounded-full font-medium text-sm tracking-wide mb-8">
               <Lock className="w-4 h-4" /> Compra 100% Segura
             </div>
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-bold mb-6 text-foreground leading-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-display font-medium mb-6 text-foreground leading-tight">
               Você não paga nada antecipado.
             </h2>
-            <p className="text-lg text-foreground/75 mb-8 leading-relaxed font-medium">
-              Não precisa colocar cartão de crédito na internet. Não corre risco de fraude ou golpes. <strong className="text-[#e63982] font-bold">Você só paga quando o produto estiver nas suas mãos.</strong>
+            <p className="text-lg text-foreground/75 mb-8 leading-[1.6] font-normal">
+              Não precisa colocar cartão de crédito na internet. Não corre risco de fraude ou golpes. <strong className="text-[#e63982] font-medium">Você só paga quando o produto estiver nas suas mãos.</strong>
             </p>
             <div className="bg-yellow-50 border border-yellow-200 p-6 rounded-2xl">
               <h4 className="font-bold text-yellow-800 flex items-center gap-2 mb-3 text-lg">
