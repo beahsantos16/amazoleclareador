@@ -1,0 +1,87 @@
+Do NOT change layout, colors, design, buttons, links, structure, animations, floating product image, pink problem section, ANVISA section, price or anything else.
+
+Only update the MAIN TEXTS to reflect that the product is a:
+
+"CREME ESFOLIANTE CLAREADOR DE MANCHAS"
+
+It is ONE single product for multiple uses.
+
+Update the following sections with the new messaging:
+
+-----------------------------------------
+
+HEADER HEADLINE:
+
+Change to:
+
+"CREME ESFOLIANTE CLAREADOR Nº1 DO BRASIL"
+
+Keep:
+"PAGUE SOMENTE NA ENTREGA – SEM GOLPES, SEM RISCO!"
+
+-----------------------------------------
+
+HERO TITLE:
+
+Change to:
+
+"Creme Esfoliante Clareador que Elimina Manchas Escuras nas Axilas, Virilha, Melasma e Marcas de Acne"
+
+HERO SUBTITLE:
+
+"O Creme Esfoliante Clareador AMAZOLÉ que clareia todos os tipos de manchas e transforma sua pele em poucas semanas."
+
+Update bullet points to:
+
+✔ Clareia manchas escuras nas axilas  
+✔ Clareia virilhas escuras  
+✔ Auxilia no clareamento do melasma  
+✔ Reduz manchas e marcas de acne  
+✔ Esfolia suavemente enquanto promove clareamento  
+✔ Um único produto para vários tipos de uso  
+
+-----------------------------------------
+
+SOLUTION SECTION:
+
+Replace text with:
+
+"O Creme Esfoliante Clareador AMAZOLÉ combina ação esfoliante suave com ativos clareadores potentes que ajudam a remover células mortas e agir diretamente nas manchas."
+
+"Ele pode ser utilizado nas axilas, virilhas escuras, manchas de melasma, manchas solares e marcas de acne."
+
+"Um único produto, múltiplos benefícios para sua pele."
+
+-----------------------------------------
+
+BENEFITS SECTION:
+
+Update final bullet to:
+
+✔ Um único produto para clarear diferentes tipos de manchas  
+
+-----------------------------------------
+
+FINAL CTA TEXT:
+
+Change to:
+
+"Garanta agora o seu Creme Esfoliante Clareador AMAZOLÉ por R$137,90 e pague somente quando receber."
+
+-----------------------------------------
+
+Do NOT modify:
+
+- Price (R$137,90)
+- Payment on delivery emphasis
+- ANVISA approval section
+- Quality seal placeholder
+- Testimonials
+- Before and after section
+- Pink problem section background
+- Floating transparent product image
+- Checkout link
+- Any buttons
+- Any layout or design element
+
+Only update the messaging to position it as a Cream Exfoliating Skin Lightener for multiple dark spot uses.

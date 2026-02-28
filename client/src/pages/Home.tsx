@@ -42,7 +42,7 @@ function Header() {
           <span className="font-display font-bold text-2xl md:text-3xl tracking-wider text-[#e63982]">AMAZOLÉ</span>
         </div>
         <div className="hidden md:block text-sm font-medium text-foreground/80">
-          Creme Clareador Nº1 do Brasil
+          Creme Esfoliante Clareador Nº1 do Brasil
         </div>
         <a 
           href="https://app.coinzz.com.br/checkout/1-unidade-51rkw-0"
@@ -65,18 +65,19 @@ function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-12 items-center relative z-10">
         <FadeIn>
           <h1 className="text-4xl md:text-5xl lg:text-[4rem] font-display font-bold text-foreground leading-[1.1] mb-6">
-            Elimine Melasma, Manchas de Sol e Marcas de Acne em <span className="text-[#e63982] italic">Poucas Semanas</span>
+            Creme Esfoliante Clareador que Elimina Manchas Escuras nas Axilas, Virilha, Melasma e Marcas de Acne
           </h1>
           <p className="text-lg md:text-xl text-foreground/80 mb-8 leading-relaxed font-medium">
-            O creme clareador AMAZOLÉ que está transformando a pele de milhares de mulheres no Brasil.
+            O Creme Esfoliante Clareador AMAZOLÉ que clareia todos os tipos de manchas e transforma sua pele em poucas semanas.
           </p>
           <ul className="space-y-4 mb-10">
             {[
-              "Clareia melasma profundo",
-              "Remove manchas de sol",
-              "Uniformiza virilhas escuras e axilas",
-              "Reduz marcas de acne",
-              "Resultados visíveis rapidamente"
+              "Clareia manchas escuras nas axilas",
+              "Clareia virilhas escuras",
+              "Auxilia no clareamento do melasma",
+              "Reduz manchas e marcas de acne",
+              "Esfolia suavemente enquanto promove clareamento",
+              "Um único produto para vários tipos de uso"
             ].map((item, i) => (
               <li key={i} className="flex items-center gap-3">
                 <CheckCircle2 className="w-6 h-6 text-[#e63982] shrink-0" />
@@ -169,8 +170,14 @@ function Solution() {
           <h2 className="text-3xl md:text-5xl font-display font-bold mb-6 text-foreground leading-[1.15]">
             A Solução Definitiva Para Uma <span className="text-[#e63982] italic">Pele Clara e Uniforme</span>
           </h2>
-          <p className="text-lg md:text-xl text-foreground/75 leading-relaxed mb-10 font-medium">
-            O Creme Clareador AMAZOLÉ foi desenvolvido com ativos potentes que agem diretamente na raiz da mancha, promovendo clareamento progressivo, seguro e eficaz. Milhares de clientes já comprovaram os resultados.
+          <p className="text-lg md:text-xl text-foreground/75 leading-relaxed mb-6 font-medium">
+            O Creme Esfoliante Clareador AMAZOLÉ combina ação esfoliante suave com ativos clareadores potentes que ajudam a remover células mortas e agir diretamente nas manchas.
+          </p>
+          <p className="text-lg md:text-xl text-foreground/75 leading-relaxed mb-6 font-medium">
+            Ele pode ser utilizado nas axilas, virilhas escuras, manchas de melasma, manchas solares e marcas de acne.
+          </p>
+          <p className="text-lg md:text-xl text-foreground/75 leading-relaxed mb-10 font-medium font-bold text-[#e63982]">
+            Um único produto, múltiplos benefícios para sua pele.
           </p>
           <CtaButton className="items-start" />
         </FadeIn>
@@ -185,7 +192,7 @@ function Benefits() {
     "Autoestima elevada",
     "Resultados visíveis em poucas semanas",
     "Fórmula segura e testada",
-    "Indicado para melasma, axilas, virilhas escuras, manchas de sol e acne"
+    "Um único produto para clarear diferentes tipos de manchas"
   ];
   
   return (
