@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { CheckCircle2, Star, ChevronDown, Lock, MousePointerClick, Truck, Wallet, Sparkles } from "lucide-react";
+import { CheckCircle2, Star, ChevronDown, Lock, MousePointerClick, Truck, Wallet, Sparkles, ShieldCheck } from "lucide-react";
 import { CtaButton } from "@/components/CtaButton";
 
 // Import Assets
